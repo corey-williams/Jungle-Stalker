@@ -1,0 +1,5 @@
+## Interface: 120000
+## Title: Tanaan Rare Helper
+## Notes: Adds waypoints for incomplete Tanaan rares
+## Version: 1.0
+TanaanRareHelper.lua
